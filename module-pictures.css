@@ -32,3 +32,26 @@ main .topic-row:hover { transform:none; }
   main .topic-row { grid-template-columns:minmax(0,1fr) clamp(74px,24vw,127px); gap:10px; }
   .topic-copy p { font-size:.94rem; }
 }
+@media(max-width:520px) {
+  main .topic-row {
+    --topic-thumb:clamp(82px,27vw,125px);
+    --topic-thumb-height:calc(var(--topic-thumb) * .75);
+    position:relative;
+    display:flow-root;
+  }
+  .topic-copy::before {
+    content:"";
+    float:right;
+    width:var(--topic-thumb);
+    height:var(--topic-thumb-height);
+    margin:0 0 .5rem .65rem;
+  }
+  .topic-preview {
+    position:absolute;
+    top:13px;
+    right:13px;
+    width:var(--topic-thumb);
+    height:var(--topic-thumb-height);
+    min-height:0;
+  }
+}
