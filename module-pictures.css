@@ -1,0 +1,6 @@
+main .unit h2{margin-top:0;overflow-wrap:anywhere}
+.topic-preview{display:block;max-width:460px;margin:0 0 13px}
+.topic-preview img{display:block;width:100%;height:auto;border-radius:12px}
+.topic-preview:focus-visible{outline:3px solid #6439b7;outline-offset:4px;border-radius:12px}
+@media(max-width:500px){main .unit{padding:14px}}
+.topic-preview img{aspect-ratio:16/9;object-fit:cover;object-position:center}

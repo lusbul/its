@@ -34,3 +34,7 @@ header h1,.its-try{overflow-wrap:anywhere}
 .its-lesson-resources figcaption{margin-top:5px;font-size:.88rem;color:#345a7d}
 .its-lesson-resources li+li{margin-top:6px}
 @media print{.its-lesson-resources{display:none}}
+.its-topic-cover{margin:1px 0 18px;max-width:660px}
+.its-topic-cover figcaption{justify-content:flex-start}
+@media print{.its-topic-cover{display:none}}
+.its-topic-cover img{aspect-ratio:16/9;object-fit:cover;object-position:center;background:#eef5fb}
