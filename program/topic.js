@@ -3,10 +3,8 @@
 (() => {
   const base=document.currentScript?.src;
   if(!base)return;
-  const link=document.createElement('link');
-  link.rel='stylesheet';link.href=new URL('topic-lab.css?v=1',base);document.head.append(link);
   const script=document.createElement('script');
-  script.src=new URL('topic-lab.js?v=1',base);document.head.append(script);
+  script.src=new URL('topic-lab.js?v=2',base);document.head.append(script);
 })();
 
 (() => {
